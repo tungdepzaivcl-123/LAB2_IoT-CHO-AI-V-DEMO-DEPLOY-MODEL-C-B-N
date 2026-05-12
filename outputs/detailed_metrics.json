@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.6483300589390962,
+  "precision": 0.450920245398773,
+  "recall": 1.0,
+  "f1": 0.6215644820295984,
+  "confusion_matrix": [
+    [
+      732,
+      716
+    ],
+    [
+      0,
+      588
+    ]
+  ],
+  "roc_auc": 0.96303486864359,
+  "test_samples": 2036,
+  "positive_samples": 588,
+  "negative_samples": 1448
+}
